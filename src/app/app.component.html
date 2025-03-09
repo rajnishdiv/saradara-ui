@@ -1,0 +1,10 @@
+<!-- <app-login *ngIf="!isLoggedIn" (loginSuccess)="onLogin()"></app-login>
+<app-top-nav></app-top-nav>
+<div class="main-container p-4">
+    <router-outlet></router-outlet>
+</div> -->
+<!-- <app-login *ngIf="!isLoggedIn" (loginSuccess)="onLogin()"></app-login> -->
+<app-top-nav  *ngIf="isLoggedIn"></app-top-nav>
+<div [ngClass]="{ 'main-container p-4': isLoggedIn }">
+    <router-outlet></router-outlet>
+</div>

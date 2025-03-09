@@ -1,0 +1,64 @@
+<div class="row mb-1">
+    <div class="col-12 position-relative">
+        <div class="row align-items-center">
+            <div class="col-6">
+                <h5 class="fs-4 fw-semibold text-dark" style="padding-bottom: 10px; margin-top: -5px;">
+                    Employee
+                </h5>
+            </div>
+            <div class="col-6 d-flex justify-content-end align-items-center">
+                <div class="btn-group me-3" role="group" aria-label="Button group with nested dropdown">
+                    <div class="btn-group" role="group">
+                        <button type="button" class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                            CREATE
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="empl-cr-edit">Create Employee</a></li>
+                            <li><a class="dropdown-item" href="#">Create Department</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Vertical Line -->
+                <div class="vr bg-dark" style="height: 30px; width: 1px;"></div>
+                <a class="nav-link" style="padding-left: 10px;" href="#" data-bs-toggle="tooltip" title="Setting">
+                    <i class="fa-solid fa-gear"></i>
+                </a>
+            </div>
+
+        </div>
+        <!-- <span class="position-absolute bottom-0 start-0 w-100 bg-gradient-primary"
+     style="height: 1px; border-radius: 2px;"></span> -->
+    </div>
+</div>
+<div class="row">
+    <div class="col-12">
+        <table class="table table-striped table-hover table-bordered">
+            <thead>
+                <tr>
+                    <th class="select-checkbox">
+                        <input type="checkbox" id="select-all">
+                    </th>
+                    <th class="sortable" data-sort="ecode">E CODE</th>
+                    <th class="sortable" data-sort="name">NAME</th>
+                    <th class="sortable" data-sort="department">DEPARTMENT</th>
+                    <th class="sortable" data-sort="designation">DESIGNATION</th>
+                    <th>DEFAULT LOCATION</th>
+                    <th>REPORTING TO</th>
+                    <th class="sortable" data-sort="grade">GRADE</th>
+                    <th>EDIT</th>
+                    <th>VIEW</th>
+                </tr>
+            </thead>
+            <tbody id="grid-view-body">
+                <!-- Data will be populated here -->
+            </tbody>
+        </table>
+
+        <!-- Pagination -->
+        <nav>
+            <ul class="pagination justify-content-center" id="pagination">
+                <!-- Pagination items will be populated here -->
+            </ul>
+        </nav>
+    </div>
+</div>

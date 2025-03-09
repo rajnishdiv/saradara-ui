@@ -1,0 +1,56 @@
+<body>
+    <!-- Promotion Section -->
+    <div class="promotion-section">
+        <div class="promotion-content">
+            <h1>Welcome to CRM</h1>
+            <p>Your complete solution to manage customer relationships effectively.</p>
+        </div>
+    </div>
+
+    <!-- Login Section -->
+    <div class="login-section">
+        <div class="login-card">
+            <h4 class="text-center mb-4">CRM Login</h4>
+            <form [formGroup]="loginForm">
+                <div class="mb-3">
+                    <label for="username" class="form-label">Username</label>
+                    <input type="text" class="form-control" formControlName="username" id="username"
+                        placeholder="Enter your username" required>
+                    <div *ngIf="loginForm.get('username')?.invalid && loginForm.get('username')?.touched">
+                        Username is required.
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label for="password" class="form-label">Password</label>
+                    <input type="password" class="form-control" formControlName="password" id="password"
+                        placeholder="Enter your password" required>
+                    <div *ngIf="loginForm.get('password')?.invalid && loginForm.get('password')?.touched">
+                        Password is required.
+                    </div>
+                </div>
+                <div class="mb-3 form-check">
+                    <input type="checkbox" class="form-check-input" id="rememberMe">
+                    <label class="form-check-label" for="rememberMe">Remember me</label>
+                </div>
+                <button type="submit" class="btn btn-primary w-100" [disabled]="loginForm.invalid"
+                    (click)="onLoginDb()">Login</button>
+            </form>
+            <p class="text-center my-3">OR</p>
+            <div class="social-btn d-flex justify-content-center">
+                <button class="btn btn-danger" (click)="onLoginGoogle()">
+                    <i class="bi bi-google"></i> Google
+                </button>
+                <button class="btn btn-dark" (click)="onLoginGithub()">
+                    <i class="bi bi-github"></i> GitHub
+                </button>
+                <button class="btn btn-primary" (click)="onLoginFacebook()">
+                    <i class="bi bi-facebook"></i> Facebook
+                </button>
+                
+            </div>
+            <p class="text-center mt-3">
+                <a href="#" class="text-decoration-none">Forgot Password?</a>
+            </p>
+        </div>
+    </div>
+</body>

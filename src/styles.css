@@ -1,0 +1,357 @@
+/* You can add global styles to this file, and also import other style files */
+:root {
+    --primary-gradient: linear-gradient(135deg, #6a11cb, #2575fc);
+    --secondary-gradient: linear-gradient(135deg, #ec4899, #8b5cf6);
+    --top-nav-bg: #ffffff;
+    --top-nav-font-color: #1f2937;
+    /* Dark blue */
+    --side-nav-bg: #1f2937;
+    /* Dark gray */
+    --side-nav-font-color: #ffffff;
+    --side-nav-icon-color: #ffffff;
+    --main-container-bg: #f3f4f6;
+    /* Light gray */
+    --main-container-font-color: #1f2937;
+    /* Dark gray */
+    --hover-bg: rgba(255, 255, 255, 0.1);
+}
+
+html,
+body {
+    background-color: var(--top-nav-bg);
+    color: var(--side-nav-font-color);
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+.btn:hover,
+.btn:focus,
+.dropdown-item:hover,
+.dropdown-item:focus,
+.navbar-toggler:hover,
+.navbar-toggler:focus {
+    background-color: inherit !important;
+    color: white !important;
+    text-decoration: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+.default-icon {
+    font-size: 20px;
+    width: 20px;
+    height: 20px;
+    color: #fff;
+}
+
+.d-flex.align-items-right.align-items-center:hover {
+    background-color: rgba(4, 118, 208, 0.8) !important;
+    color: #fff !important;
+    cursor: pointer;
+}
+
+#top-navbar {
+    display: flex;
+    align-items: center;
+    background-color: var(--top-nav-bg) !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: var(--top-nav-font-color) !important;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.container-fluid {
+    height: 100%;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.offcanvas-title,
+.navbar-brand,
+.navbar-toggler {
+    /* line-height: 1.5; */
+    /* margin: 0 !important;
+    padding: 0 !important; */
+    margin-left: 5px;
+}
+
+.navbar-toggler {
+    border-radius: 0 !important;
+    border-width: 0 !important;
+    margin-left: 0;
+    position: absolute;
+    left: 200px;
+}
+
+.d-flex.align-items-center.justify-content-end {
+    height: 100%;
+}
+
+.d-flex.align-items-right.align-items-center {
+    padding: 1em 1em;
+}
+
+.d-flex.align-items-right.align-items-center:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    cursor: pointer;
+    height: 100%;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.d-flex.align-items-right.align-items-center img {
+    width: 40px;
+    height: 40px;
+    transition: fill 0.3s ease;
+    object-fit: cover;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.offcanvas.offcanvas-start,
+.offcanvas.offcanvas-end {
+    width: auto !important;
+    max-width: 300px !important;
+}
+
+#offcanvasDarkNavbar {
+    top: 52px;
+}
+
+.main-container {
+    background-color: var(--main-container-bg);
+    padding: 1rem;
+    border-radius: 0px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: margin-left 0.3s ease, width 0.3s ease;
+    margin-top: 52px;
+    min-height: 100%;
+    color: var(--main-container-font-color);
+}
+
+.shrink-main-on-max {
+    margin-left: 277px;
+    /* Reduced margin for minimized state */
+    width: calc(100% - 261px);
+    /* Reduced width for minimized state */
+    transition: margin-left 0.3s ease, width 0.3s ease;
+}
+
+.shrink-main-on-min {
+    margin-left: 53px;
+    /* Reduced margin for minimized state */
+    width: calc(100% - 37px);
+    /* Reduced width for minimized state */
+    transition: margin-left 0.3s ease, width 0.3s ease;
+}
+
+.prominent-container {
+    background-color: gray;
+    padding: 1rem;
+    border-radius: 0px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: margin-left 0.3s ease, width 0.3s ease;
+    margin-top: 72px;
+    min-height: 100%;
+    /* margin-left: 285px; */
+    /* Default offset when expanded */
+    /* width: calc(100% - 200px); */
+    /* Default width when expanded */
+}
+
+.shrink-on-max {
+    margin-left: 288px;
+    /* Reduced margin for minimized state */
+    width: calc(100% - 290px);
+    /* Reduced width for minimized state */
+    transition: margin-left 0.3s ease, width 0.3s ease;
+}
+
+.shrink-on-min {
+    margin-left: 65px;
+    /* Reduced margin for minimized state */
+    width: calc(100% - 67px);
+    /* Reduced width for minimized state */
+    transition: margin-left 0.3s ease, width 0.3s ease;
+}
+
+.offcanvas-body {
+    flex-grow: 1 !important;
+    padding: 0rem 0rem !important;
+    overflow-y: auto !important;
+}
+
+.dropdown-menu.dropdown-menu-end {
+    border-radius: 0;
+}
+
+.menu-label {
+    margin-left: 5px;
+    display: none;
+    transition: opacity 0.3s ease;
+    color: var(--side-menu-label-color);
+    /* Menu label color */
+}
+
+.menu-label.visible {
+    display: inline-block;
+    opacity: 1;
+    min-width: 215px;
+}
+
+.nav-item {
+    width: 100%;
+}
+
+.nav-item .nav-link {
+    display: block;
+    width: 100%;
+    padding: 1rem 1rem;
+    color: var(--side-nav-font-color);
+    /* Nav link font color */
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dropdown-menu .dropdown-item,
+.nav-item .nav-link:hover {
+    background-color: rgba(4, 118, 208, 0.8);
+    color: white;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    #idUserid {
+        display: none;
+    }
+
+    .prominent-container {
+        width: 88%;
+        margin-left: 4px;
+    }
+
+    .main-container {
+        width: 93%;
+        margin-left: 1px;
+    }
+}
+
+#offcanvasDarkNavbar {
+    /* background-color: var(--side-nav-bg) !important; */
+    background: url('https://www.transparenttextures.com/patterns/brushed-alum.png'), linear-gradient(135deg, #6a11cb, #2575fc);
+    /* Textured gradient background */
+    color: var(--side-nav-icon-color) !important;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.7);
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+
+.text-gradient {
+    background: linear-gradient(90deg, var(--top-nav-bg), #2575fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.bg-gradient-primary {
+    background: linear-gradient(90deg, var(--top-nav-bg), #2575fc);
+}
+
+/* .btn-primary {
+      background: linear-gradient(90deg, var(--top-nav-bg), #2575fc);
+      border: none;
+      transition: transform 0.2s ease;
+     } */
+
+/* .btn-primary:hover {
+      transform: translateY(-2px);
+     } */
+
+button {
+    border-radius: 0 !important;
+    background-color: inherit !important;
+    border-color: inherit !important;
+    border-width: 0 !important;
+    border: none;
+    color: var(--side-menu-label-color) !important;
+    transition: transform 0.2s ease;
+}
+
+button:hover,
+button:focus {
+    background-color: inherit !important;
+    /* No change on hover */
+    color: var(--side-menu-label-color) !important;
+    /* Same color on hover */
+    box-shadow: none !important;
+    /* Removes any shadow on hover */
+    outline: none !important;
+    /* Removes focus outline */
+}
+
+.dropdown-menu {
+    border-radius: 0 !important;
+    transition: transform 0.2s ease;
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(179, 183, 108, 0.4);
+    /* Light blue on hover */
+}
+
+.select-checkbox {
+    width: 1.5rem;
+    text-align: center;
+}
+
+.sortable {
+    cursor: pointer;
+}
+
+.sortable:after {
+    content: ' 🔽';
+    /* Default sort icon */
+}
+
+.sortable.asc:after {
+    content: ' 🔼';
+    /* Ascending sort icon */
+}
+
+.sortable.desc:after {
+    content: ' 🔽';
+    /* Descending sort icon */
+}
+
+.accordion,
+.accordion-item {
+    border-radius: 0 !important;
+    /* Override any existing border-radius */
+}
+
+button,
+input,
+label,
+select,
+summary,
+textarea,
+select,
+input {
+    border-radius: 0 !important;
+    border: none;
+}
+
+button,
+input,
+label,
+select,
+summary,
+textarea,
+select,
+input:hover {
+    background-color: inherit !important;
+    /* color: white !important; */
+    text-decoration: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
